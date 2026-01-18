@@ -1,0 +1,30 @@
+.sw-footer {
+    background: radial-gradient(circle at top, #111 0%, #000 70%);
+    padding: 30px 0 20px;
+    text-align: center;
+    color: #999;
+    font-family: 'Arial', sans-serif;
+    position: relative;
+}
+
+/* светящаяся линия */
+.sw-footer__line {
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #f5c518, transparent);
+    box-shadow: 0 0 12px #f5c518;
+    margin-bottom: 15px;
+}
+
+.sw-footer__text {
+    color: #f5c518;
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.sw-footer__sub {
+    font-size: 12px;
+    opacity: 0.7;
+}
