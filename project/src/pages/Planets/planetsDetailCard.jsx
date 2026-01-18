@@ -16,7 +16,7 @@ const PlanetsDetailsPage = () => {
       })
   }, [index])
 
-  if (loading) return <h2>Error</h2>
+  if (loading) return <h2>Loading</h2>
   return (
     <div className="user-details">
       <h1>{planets.name}</h1>
