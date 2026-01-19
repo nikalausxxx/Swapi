@@ -11,3 +11,15 @@
     left: 0;
     width: 100%;
 }
+
+.row {
+    display: flex;
+    margin: 0 -15px;
+    flex-wrap: wrap;
+}
+
+.col-4 {
+        width: calc(25% - (120px / 4));
+        padding: 10px 15px;
+        text-decoration: none;
+}

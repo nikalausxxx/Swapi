@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react'
-import { Link } from 'react-router-dom'
+import React, { useEffect, useState } from 'react'
 import './user.modules.css'
+import EntityCard from "../../features/ui/EntityCard";
 
 function Users() {
   const [users, setUsers] = useState([])
@@ -12,15 +12,15 @@ function Users() {
   }, [])
 
   return (
-    <div className="blok-user">
+    <div className="row">
       {users.map((user, index) => (
-        <Link key={user.name} to={`/characters/${index + 1}`} className="userclick" >
-          <div className="user-card">
-            <h3>Name: {user.name}</h3>
-            <h3>Height: {user.height}</h3>
-            <h3>Mass: {user.mass}</h3>
-          </div>
-        </Link>
+        <div className="col-4">
+          <EntityCard link={`/characters/${index + 1}`} list={{
+            name: user.name,
+            height: user.height,
+            mass: user.mass
+          }} />
+        </div>
       ))}
     </div>
   )

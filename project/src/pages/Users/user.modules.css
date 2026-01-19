@@ -1,8 +1,7 @@
 .blok-user {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: 20px;
-    padding: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
 }
 .user-card {
     background: linear-gradient(145deg, #0b0b0b, #1a1a1a);
@@ -43,69 +42,4 @@
     letter-spacing: 1px;
     text-transform: uppercase;
     color: #f5c518;
-}
-.user-details {
-    max-width: 400px;
-    margin: 50px auto;
-    padding: 30px;
-    background: #2c1a12;
-    background-image:
-            linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
-            url('https://www.transparenttextures.com/patterns/dark-leather.png'); /* Текстура кожи/пергамента */
-
-    border: 4px double #d4af37;
-    border-radius: 15px;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5), inset 0 0 50px rgba(212, 175, 55, 0.1);
-
-    color: #e0d5b0;
-    font-family: 'Georgia', serif;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
-}
-
-
-
-
-
-.user-details h1 {
-    font-family: 'Times New Roman', serif;
-    color: #d4af37; /* Золотой цвет */
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    border-bottom: 2px solid #d4af37;
-    padding-bottom: 10px;
-    margin-bottom: 20px;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
-}
-
-.user-details p {
-    font-size: 1.1rem;
-    margin: 12px 0;
-    padding: 5px;
-    border-bottom: 1px dotted rgba(212, 175, 55, 0.3);
-    display: flex;
-    justify-content: space-between;
-}
-
-.user-details p::first-letter {
-    text-transform: uppercase;
-}
-
-.user-details p strong {
-    color: #f0e68c;
-}
-
-.user-details:hover {
-    box-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
-    transition: all 0.5s ease;
-}
-
-.user-details::before {
-    content: "✧";
-    position: absolute;
-    top: 5px;
-    left: 5px;
-    color: #d4af37;
-    font-size: 20px;
 }

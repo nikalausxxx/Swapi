@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'react'
-import {Link} from "react-router-dom"
+import React, { useEffect, useState } from 'react'
+import EntityCard from "../../features/ui/EntityCard";
+
 import './starships.modules.css'
 
 function Starships() {
@@ -12,15 +13,13 @@ function Starships() {
   }, [])
 
   return (
-    <div className="blok-user">
-      {starships.map((starships, index) => (
-        <Link key={starships.name} to={`/starships/${index + 1}`} className="userclick" >
-          <div className="user-card">
-            <h3>Name: {starships.name}</h3>
-            <h3>Cost in credits: {starships.cost_in_credits}</h3>
-            <h3>Manufacturer: {starships.manufacturer}</h3>
-          </div>
-        </Link>
+    <div className="row">
+      {starships.map((starship, index) => (
+        <EntityCard link={`/starships/${index + 1}`} list={{
+          name: starship.name,
+          'cost in credits': starship.cost_in_credits,
+          manufacturer: starship.manufacturer
+        }} />
       ))}
     </div>
   )

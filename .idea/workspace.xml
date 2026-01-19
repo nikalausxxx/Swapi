@@ -4,11 +4,42 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5d937bfa-2c99-4597-89a3-2eea4ae7d49e" name="Changes" comment="" />
+    <list default="true" id="5d937bfa-2c99-4597-89a3-2eea4ae7d49e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/project/src/features/ui/CardDetails/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/project/src/features/ui/EntityCard/EntityCard.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/project/src/features/ui/EntityCard/EntityCard.module.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/project/src/features/ui/EntityCard/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/project/src/pages/PlanetsPage/PlanetsPage.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/project/src/pages/PlanetsPage/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/project.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/project/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/project/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/App.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/App.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/pages/Planets/planets.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/pages/PlanetsPage/planets.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/pages/Planets/planets.modules.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/pages/Planets/planetsDetailCard.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/pages/PlanetsPage/planetsDetailCard.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/pages/Starship/starship.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/pages/Starship/starship.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/pages/Starship/starshipDetailCard.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/pages/Starship/starshipDetailCard.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/pages/Starship/starships.modules.css" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/pages/Starship/starships.modules.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/pages/Users/user.modules.css" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/pages/Users/user.modules.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/pages/Users/users.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/pages/Users/users.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/wigets/footer/Footer.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/wigets/footer/Footer.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/wigets/header/Header.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/wigets/header/Header.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/wigets/header/Header.modules.css" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/wigets/header/Header.module.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/wigets/main/Main.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/features/ui/CardDetails/CadDetails.module.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project/src/wigets/main/Main.modules.css" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/features/ui/CardDetails/CardDetails.jsx" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0
@@ -23,13 +54,18 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
     "last_opened_file_path": "/Users/mac/Desktop/project 1",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "ts.external.directory.path": "/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "C:\\Program Files\\JetBrains\\WebStorm 2025.2.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -44,7 +80,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-WS-252.26830.93" />
+        <option value="bundled-js-predefined-d6986cc7102b-b598e85cdad2-JavaScript-WS-252.25557.126" />
       </set>
     </attachedChunks>
   </component>
@@ -58,6 +94,7 @@
       <workItem from="1768474164999" duration="29378000" />
       <workItem from="1768738568244" duration="314000" />
       <workItem from="1768740772430" duration="52000" />
+      <workItem from="1768789405846" duration="6959000" />
     </task>
     <servers />
   </component>

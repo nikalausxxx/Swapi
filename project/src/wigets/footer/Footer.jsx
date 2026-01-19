@@ -6,7 +6,7 @@ function Footer() {
       <div className="sw-footer__line" />
 
       <p className="sw-footer__text">
-        © 2026 STAR WARS
+        © {new Date().getFullYear()} STAR WARS
       </p>
 
       <p className="sw-footer__sub">

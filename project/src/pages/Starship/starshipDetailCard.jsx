@@ -1,6 +1,7 @@
 import { useParams } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import './starships.modules.css'
+import CardDetails from "../../features/ui/CardDetails/index.js";
 
 const StarshipsDetailCard = () => {
   const { index } = useParams()
@@ -18,21 +19,20 @@ const StarshipsDetailCard = () => {
 
   if (loading) return <h2>Loading</h2>
   return (
-    <div className="user-details">
-      <h1>{starships.name}</h1>
-      <p>Model:  {starships.model}</p>
-      <p>Manufacturer:  {starships.manufacturer}</p>
-      <p>Cost in credits:  {starships.cost_in_credits}</p>
-      <p>Length:  {starships.length}</p>
-      <p>Max atmosphering speed:  {starships.max_atmosphering_speed}</p>
-      <p>Crew:  {starships.crew}</p>
-      <p>Passengers:  {starships.passengers}</p>
-      <p>Cargo_capacity: {starships.cargo_capacity}</p>
-      <p>Consumables: {starships.consumables}</p>
-      <p>Hyperdrive rating: {starships.hyperdrive_rating}</p>
-      <p>MGLT: {starships.MGLT}</p>
-      <p>Starship class: {starships.starship_class}</p>
-    </div>
+    <CardDetails title={starships.name} list={{
+      'model': starships.model,
+      'manufacturer': starships.manufacturer,
+      'cost in credits': starships.cost_in_credits,
+      length: starships.length,
+      'max atmosphering speed': starships.max_atmosphering_speed,
+      crew: starships.crew,
+      passengers: starships.passengers,
+      'cargo capacity': starships.cargo_capacity,
+      consumables: starships.consumables,
+      'hyperdrive rating': starships.hyperdrive_rating,
+      MGLT: starships.MGLT,
+      starship_class: starships.starship_class,
+    }} />
   )
 }
 export default StarshipsDetailCard

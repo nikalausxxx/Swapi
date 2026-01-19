@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom'
-import './Header.modules.css'
+import styles from './Header.module.css'
 
 function Header() {
   return (
-    <header className="sw-header">
-      <div className="sw-logo">STAR WARS</div>
+    <header className={styles.sw_header}>
+      <div className={styles.sw_logo}>STAR WARS</div>
       <nav className="sw-nav">
         <Link to="/" className="sw-link">Home</Link>
         <Link to="/characters" className="sw-link">Characters</Link>
